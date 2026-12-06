@@ -1,0 +1,69 @@
+/*
+    Project: Utku Ün · The Kurt's Path
+    Copyright: © 2026 Utku Ün. All rights reserved.
+    Created: 2026-11-04
+    Author: Utku Ün (Kurt)
+
+*/
+
+
+/* ============================================================================
+   SAYFA KABUĞU · PAGE SHELL
+============================================================================ */
+
+.page-shell {
+
+    /* BOYUTLANDIRMA */
+    width: 100%;
+    max-width: 1160px;
+    /* Padding ve border, toplam genişlik ve yüksekliğe dahildir. */
+    box-sizing: border-box;
+
+    /* DIŞ BOŞLUKLAR */
+    margin-inline: auto;
+
+    /* İÇ BOŞLUKLAR */
+    padding-inline: clamp(16px, 4vw, 36px);
+
+    /* YERLEŞİM */
+    display: flex;
+    flex-direction: column;
+
+    /* HİZALAMA */
+    /* Çocuk öğeler kullanılabilir yatay alanı doldurur. */
+    align-items: stretch;
+
+    /* ARALIKLAR */
+    row-gap: 0;
+
+}
+
+.page-shell.header {
+
+    /* İÇ BOŞLUKLAR */
+    padding-top: 1rem;  /* 1rem: 16px */
+    padding-bottom: 1rem;
+
+}
+
+.page-shell.content {
+
+    /* İÇ BOŞLUKLAR */
+    padding-top: 5rem;  /* 5rem: 80px */
+    padding-bottom: 5rem;
+
+    /* ARALIKLAR */
+    row-gap: 5rem;
+
+}
+
+.page-shell.footer {
+
+    /* İÇ BOŞLUKLAR */
+    padding-top: 2.5rem;  /* 2.5rem: 56px */
+    padding-bottom: 2.5rem;  /* 2.5rem: 56px */
+
+    /* ARALIKLAR */
+    row-gap: 2.5rem;
+
+}

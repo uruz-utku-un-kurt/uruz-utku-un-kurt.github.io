@@ -1,0 +1,161 @@
+/*
+    Component: banner-card
+    Project: Uruz - Web Design Architecture
+    Category: Content Card
+    Author: Uruz · Utku Ün · Kurt
+    Created: 2026-10-28
+    Version: 1.0.0
+*/
+
+
+/* ============================================================================
+   AFİŞ KARTI · BANNER CARD
+============================================================================ */
+
+.banner-card {
+
+    /* DIŞ BOŞLUKLAR */
+    margin: 0;
+
+    /* İÇ BOŞLUKLAR */
+    padding: 0;
+
+    /* METİN GÖRÜNÜMÜ */
+    font-family: var(--font-family-base)
+    
+}
+
+
+/* ============================================================================
+   ALT ÇİZGİ · UNDERLINE
+============================================================================ */
+
+.banner-card.banner-underline {
+
+    /* DIŞ BOŞLUKLAR */
+    margin: 0;
+
+    /* İÇ BOŞLUKLAR */
+    padding: 0;
+
+    /* KONUMLANDIRMA */
+    position: relative;
+
+}
+
+.banner-card.banner-underline::after {
+
+    /* BOYUTLANDIRMA */
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    max-width: 780px;
+
+    /* KENARLIK */
+    border-bottom: 1px solid var(--color-line);
+
+}
+
+/* ============================================================================
+   AFİŞ BAŞLIĞI · BANNER TITLE
+============================================================================ */
+
+.banner-card .banner-title {
+
+    /* BOYUTLANDIRMA */
+    /* Satırın okunabilir uzunluğunu sınırlandırır. */
+    max-width: 680px;
+
+    /* DIŞ BOŞLUKLAR */
+    margin: 0;
+
+    /* İÇ BOŞLUKLAR */
+    padding: 0;
+    
+    /* METİN GÖRÜNÜMÜ */
+    color: var(--color-title-primary);
+
+}
+
+.banner-card .banner-soft-title {
+
+    /* METİN GÖRÜNÜMÜ */
+    color: var(--color-title-secondary);
+
+}
+
+.banner-card .banner-title.primary-banner-title {
+
+    /* METİN BOYUTLANDIRMA */
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+
+    /* METİN ARALIKLARI */
+    line-height: var(--line-height-heading);
+    letter-spacing: var(--letter-spacing-tight);
+
+}
+
+.banner-card .banner-title.secondary-banner-title {
+
+    /* METİN BOYUTLANDIRMA */
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+
+    /* METİN ARALIKLARI */
+    line-height: var(--line-height-heading);
+    letter-spacing: var(--letter-spacing-tight);
+
+}
+
+
+/* ============================================================================
+   AFİŞ AÇIKLAMASI · BANNER DESCRIPTION
+============================================================================ */
+
+
+
+.banner-card .banner-description {
+
+    /* BOYUTLANDIRMA */
+    /* Satırın okunabilir uzunluğunu sınırlandırır. */
+    max-width: 780px;
+
+    /* DIŞ BOŞLUKLAR */
+    margin: 0;
+
+    /* İÇ BOŞLUKLAR */
+    padding: 0;
+    padding-bottom: 20px;
+    
+    /* METİN GÖRÜNÜMÜ */
+    color: var(--color-text-secondary);
+
+}
+
+.banner-card .banner-description.primary-banner-description {
+
+    /* METİN BOYUTLANDIRMA */
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-regular);
+
+    /* METİN ARALIKLARI */
+    line-height: var(--line-height-normal);
+    letter-spacing: var(--letter-spacing-wide);
+
+}
+
+.banner-card .banner-description.secondary-banner-description {
+
+    /* METİN BOYUTLANDIRMA */
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+
+    /* METİN ARALIKLARI */
+    line-height: var(--line-height-normal);
+    letter-spacing: var(--letter-spacing-wide);
+
+}
