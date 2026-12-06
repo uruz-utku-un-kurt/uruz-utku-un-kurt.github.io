@@ -1,0 +1,29 @@
+/*
+    Component: upward-card
+    Project: Uruz - Web Design Architecture
+    Category: Effects
+    Author: Uruz · Utku Ün · Kurt
+    Created: 2026-12-03
+    Version: 1.0.0
+*/
+
+
+/* ============================================================================
+    YUKARI YÖNLÜ EFEKT · UPWARD EFFECT
+============================================================================ */
+
+.upward-effect {
+
+    /* EFEKTLER */
+    transition:
+        transform 0.2s ease,
+
+}
+
+
+.upward-effect:hover {
+
+    /* EFEKTLER */
+    transform: translateY(-2px);
+
+}

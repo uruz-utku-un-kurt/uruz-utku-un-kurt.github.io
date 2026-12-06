@@ -1,0 +1,29 @@
+/*
+    Component: border-effect
+    Project: Uruz - Web Design Architecture
+    Category: Effects
+    Author: Uruz · Utku Ün · Kurt
+    Created: 2026-12-03
+    Version: 1.0.0
+*/
+
+
+/* ============================================================================
+    ÇERÇEVE EFEKTİ · BORDER EFFECT
+============================================================================ */
+
+.border-effect {
+
+    /* EFEKTLER */
+    transition:
+        border-color 0.2s ease;
+
+}
+
+
+.border-effect:hover {
+
+    /* EFEKTLER */
+    border-color: var(--color-border-hover);
+
+}
