@@ -1,0 +1,106 @@
+/*
+    Component: text-palette
+    Project: Uruz - Web Design Architecture
+    Category: css
+    Author: Uruz · Utku Ün · Kurt
+    Created: 2026-11-06
+    Version: 1.0.0
+*/
+
+
+:root {
+
+    /* ============================================================================
+        METİN PALETİ · TEXT PALETTE
+    ============================================================================ */
+
+    /* ------------------------------------------------------------------------
+        METİN GÖRÜNÜMÜ · TYPOGRAPHY
+    ------------------------------------------------------------------------ */
+
+    --font-family-base:
+    system-ui,           /* İşletim sisteminin varsayılan arayüz fontu.
+                             Windows: Segoe UI benzeri sistem fontu,
+                             macOS: San Francisco,
+                             Linux: dağıtımın varsayılan sistem fontu. */
+
+    -apple-system,       /* Apple işletim sistemlerinde sistem fontunu
+                             tercih eder. Özellikle macOS ve iOS. */
+
+    BlinkMacSystemFont,  /* Apple cihazlarda Blink tabanlı tarayıcılarda
+                             sistem fontunu kullanır. Chrome ve Chromium
+                             tabanlı tarayıcılar için tarihsel destek. */
+
+    "Segoe UI",          /* Microsoft Windows'un arayüz fontu.
+                             system-ui desteği olmayan eski tarayıcılar
+                             için yedek seçenek. */
+
+    Roboto,              /* Android'in yaygın sistem fontu.
+                             system-ui desteği olmayan ortamlarda yedek. */
+
+    sans-serif;          /* Son güvence: Tarayıcının varsayılan sans-serif
+                             yazı tipini kullanır. */
+
+
+    /* ------------------------------------------------------------------------
+        METİN BOYUTLARI · TEXT SIZING
+    ------------------------------------------------------------------------ */
+
+    /* Küçük yardımcı metinlerden büyük başlıklara kadar temel boyut ölçeği. */
+
+    /* 11–12px · Küçük yardımcı metin */
+    --font-size-xs: clamp(0.6875rem, 0.66rem + 0.12vw, 0.75rem);
+
+    /* 13–14px · İkincil metin */
+    --font-size-sm: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+
+    /* 15–16px · Normal metin */
+    --font-size-base: clamp(0.9375rem, 0.8975rem + 0.12vw, 1rem);
+
+    /* 17–19px · Vurgulu metin */
+    --font-size-lg: clamp(1.0625rem, 1rem + 0.2vw, 1.1875rem);
+
+    /* 19–21px · Küçük başlık */
+    --font-size-xl: clamp(1.1875rem, 1.1175rem + 0.2vw, 1.3125rem);
+
+    /* 23–27px · Orta başlık */
+    --font-size-2xl: clamp(1.4375rem, 1.3175rem + 0.35vw, 1.6875rem);
+
+    /* 29–39px · Büyük başlık */
+    --font-size-3xl: clamp(1.8125rem, 1.4875rem + 1.1vw, 2.4375rem);
+
+    /* 45–55px · Ana başlık */
+    --font-size-4xl: clamp(2.8125rem, 2.2625rem + 2.2vw, 3.4375rem);
+
+
+    /* ------------------------------------------------------------------------
+        FONT KALINLIĞI · FONT WEIGHT
+    ------------------------------------------------------------------------ */
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+
+    /* ------------------------------------------------------------------------
+        SATIR YÜKSEKLİĞİ · LINE HEIGHT
+    ------------------------------------------------------------------------ */
+
+    --line-height-tight: 1.15;
+    --line-height-heading: 1.25;
+    --line-height-normal: 1.5;
+    --line-height-relaxed: 1.7;
+
+
+    /* ------------------------------------------------------------------------
+        HARF ARALIĞI · LETTER SPACING
+    ------------------------------------------------------------------------ */
+
+    --letter-spacing-tight: -0.03em;
+    --letter-spacing-normal: 0;
+    --letter-spacing-wide: 0.04em;
+    --letter-spacing-uppercase: 0.08em;
+
+}
