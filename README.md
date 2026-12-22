@@ -1,6 +1,5 @@
 # [uruz-utku-un-kurt.github.io](https://uruz-utku-un-kurt.github.io/tr/index.html)
 
-
 ## TR
 Kurt'un Yolu'nun başlangıç ​​noktası; keşif, yaratım ve buluşlarla dolu dünyama
 açılan bir kapı. Fikirlerin biçimlendiği, projelerin hayata geçtiği ve farklı yolların
