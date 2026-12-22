@@ -1,1 +1,1 @@
-[uruz-utku-un-kurt.github.io](https://uruz-utku-un-kurt.github.io/tr/)
+[uruz-utku-un-kurt.github.io](https://uruz-utku-un-kurt.github.io/)
